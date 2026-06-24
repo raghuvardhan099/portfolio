@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankamreddy Raghu Vardhan | Electrical & Electronics Engineer Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Ankamreddy Raghu Vardhan, an Electrical and Electronics Engineering undergraduate specializing in Control Systems, Power Electronics, EV Battery Systems, and IoT.">
+    <meta name="keywords" content="Ankamreddy Raghu Vardhan, Electrical Engineer, EEE Portfolio, EV Battery Management, MATLAB, Simulink, IoT, VLSI, Verilog, Control Systems">
+    <meta name="author" content="Ankamreddy Raghu Vardhan">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons for modern UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Circuit/Electricity Effect -->
+    <canvas id="circuitCanvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-prefix">A</span>R<span class="logo-suffix">V</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#publications" class="nav-link">Research</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#leadership" class="nav-link">Leadership & Achievements</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-greeting">Hi there, I'm</span>
+                    <h1 class="hero-name">Ankamreddy Raghu Vardhan</h1>
+                    <h2 class="hero-title">Electrical & Electronics Engineer</h2>
+                    <p class="hero-lead">Undergraduate researcher focused on control systems, power electronics, IoT communication, and EV battery management systems. Bridging theoretical engineering with real-world smart technology solutions.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#publications" class="btn btn-primary"><i class="fa-solid fa-book-bookmark"></i> Read Publications</a>
+                        <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <a href="mailto:raghuvardhanankamreddy78@gmail.com" title="Email Me" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://linkedin.com/in/raghuvardhan09" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/raghuvardhan099" target="_blank" rel="noopener noreferrer" title="GitHub Profile" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                        <a href="tel:7075590320" title="Call Me" class="social-icon"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="tech-globe-container">
+                        <!-- Neon Circuit Ring Design representing Power & Signal Flow -->
+                        <div class="circuit-ring ring-1"></div>
+                        <div class="circuit-ring ring-2"></div>
+                        <div class="circuit-ring ring-3"></div>
+                        <div class="core-node">
+                            <img src="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782240361437.jpg" alt="Ankamreddy Raghu Vardhan" class="profile-pic">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrows">
+                        <span></span>
+                        <span></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Professional Summary Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h3 class="section-title text-center">Professional Profile</h3>
+                <div class="divider"></div>
+                
+                <div class="about-grid">
+                    <div class="about-card card-glass reveal reveal-left">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h4>Professional Summary</h4>
+                        <p>I am an Electrical and Electronics Engineering undergraduate with a strong foundation in control systems, power electronics, and data analysis. I have hands-on experience in renewable energy research, having co-authored two published papers focusing on Internet of Things (IoT) protocols and Electric Vehicle (EV) battery systems.</p>
+                        <p>I thrive on applying mathematical models, simulation tools (like MATLAB/Simulink), and VLSI/RTL design principles to solve real-world engineering challenges, optimize electrical systems, and contribute to clean energy transition.</p>
+                    </div>
+
+                    <div class="education-card card-glass reveal reveal-right">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h4>Education</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2023 – 2027</span>
+                                <h5>B. Tech in Electrical & Electronics Engineering</h5>
+                                <p class="timeline-inst">GMR Institute of Technology, Rajam</p>
+                                <div class="timeline-grade">CGPA: <strong>8.13</strong> / 10</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2021 – 2023</span>
+                                <h5>Intermediate Education (MPC)</h5>
+                                <p class="timeline-inst">Sri Chaitanya Junior College, Vishakhapatnam</p>
+                                <div class="timeline-grade">Percentage: <strong>93.6%</strong></div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2020 – 2021</span>
+                                <h5>Secondary Education</h5>
+                                <p class="timeline-inst">ZP High School, Golugonda</p>
+                                <div class="timeline-grade">GPA: <strong>97.6%</strong></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h3 class="section-title text-center">Technical Expertise</h3>
+                <div class="divider"></div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-code icon-cyan"></i>
+                            <h4>Programming</h4>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>MATLAB</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Python</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>C Programming</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Frontend Development (HTML, CSS, JS)</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Core EEE Skills -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-microchip icon-teal"></i>
+                            <h4>Core Electrical</h4>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Control Systems</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Power Electronics</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Network Analysis</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Electrical Machines</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Software & Tools -->
+                    <div class="skills-category-card card-glass reveal">
+                        <div class="skills-category-header">
+                            <i class="fa-solid fa-screwdriver-wrench icon-blue"></i>
+                            <h4>Software Tools</h4>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>MS Office Suite</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>MATLAB/Simulink</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>PSPICE</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Power BI (Data Viz)</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internship & Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h3 class="section-title text-center">Internship Experience</h3>
+                <div class="divider"></div>
+
+                <div class="experience-card-container reveal">
+                    <div class="experience-card card-glass">
+                        <div class="exp-header">
+                            <div class="exp-role-company">
+                                <h4>Semiconductor Intern</h4>
+                                <h5 class="company-name">Abhayasa Semicon Technologies</h5>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="exp-date"><i class="fa-regular fa-calendar-days"></i> July 2025</span>
+                                <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Internship</span>
+                            </div>
+                        </div>
+                        <div class="exp-body">
+                            <p class="exp-summary">Focused on digital design, RTL development, and functional verification using industry-standard semiconductor design methodologies.</p>
+                            <ul class="exp-bullets">
+                                <li>
+                                    <i class="fa-solid fa-circle-nodes bullet-icon"></i>
+                                    <span>Developed and simulated <strong>Verilog HDL</strong> modules for digital circuit implementation.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-nodes bullet-icon"></i>
+                                    <span>Performed <strong>RTL design and verification</strong> to ensure functional correctness of hardware systems.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-nodes bullet-icon"></i>
+                                    <span>Created and executed <strong>test benches</strong> to validate design specifications and identify functional issues.</span>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-nodes bullet-icon"></i>
+                                    <span>Worked with <strong>Cadence</strong> and <strong>Xilinx Vivado</strong> tools for design, simulation, and debugging.</span>
+                                </li>
+                            </ul>
+                            <div class="exp-tech-tags">
+                                <span class="tag">VLSI</span>
+                                <span class="tag">RTL Design</span>
+                                <span class="tag">Verilog HDL</span>
+                                <span class="tag">Cadence</span>
+                                <span class="tag">Xilinx Vivado</span>
+                                <span class="tag">Simulation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research & Publications Section -->
+        <section id="publications" class="section publications-section">
+            <div class="container">
+                <h3 class="section-title text-center">Research & Publications</h3>
+                <div class="divider"></div>
+                <p class="section-intro text-center">Contributing to research in Renewable Energy, Internet of Things, and Smart Grid Infrastructures.</p>
+
+                <div class="publications-grid">
+                    <!-- Publication 1 -->
+                    <div class="publication-card card-glass reveal">
+                        <div class="pub-header-row">
+                            <div class="pub-badge-wrapper ieee">
+                                <i class="fa-solid fa-graduation-cap"></i> IEEE-MPCON
+                            </div>
+                            <div class="pub-year">2026</div>
+                        </div>
+                        <div class="pub-icon-wrapper">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <h4>Energy-Efficient Communication Protocols for Low-Power IoT Networks in Smart Cities</h4>
+                        <span class="pub-authors">A. Raghu Vardhan, et al.</span>
+                        <span class="pub-venue">IEEE International Conference on Smart Infrastructures</span>
+                        <p class="pub-desc">Investigates techniques to reduce packet collisions and optimize transmission power in resource-constrained IoT nodes deployed inside smart cities.</p>
+                        <div class="pub-actions">
+                            <a href="https://ieeexplore.ieee.org/document/11508318" target="_blank" rel="noopener noreferrer" class="btn-pub btn-pub-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Publisher Link
+                            </a>
+                            <button onclick="openCaseStudy('smart-cities')" class="btn-pub btn-pub-solid">
+                                Case Study <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Publication 2 -->
+                    <div class="publication-card card-glass reveal">
+                        <div class="pub-header-row">
+                            <div class="pub-badge-wrapper ijareeie">
+                                <i class="fa-solid fa-book-open"></i> IJAREEIE
+                            </div>
+                            <div class="pub-year">2025</div>
+                        </div>
+                        <div class="pub-icon-wrapper">
+                            <i class="fa-solid fa-battery-three-quarters"></i>
+                        </div>
+                        <h4>Efficient Battery Management Systems for Electric Vehicles: Architectures, Challenges and Emerging Trends</h4>
+                        <span class="pub-authors">A. Raghu Vardhan, et al.</span>
+                        <span class="pub-venue">International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering</span>
+                        <p class="pub-desc">Presents a detailed analysis of battery cell topologies, passive and active cell balancing logic, and critical hardware challenges in electric vehicles.</p>
+                        <div class="pub-actions">
+                            <a href="https://www.ijareeie.com/upload/2025/november/11_Efficient%20Battery%20Management%20Systems%20for%20Electric%20Vehicles%20Architectures,%20Challenges%20and%20Emerging%20Trends1.pdf" target="_blank" rel="noopener noreferrer" class="btn-pub btn-pub-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Publisher Link
+                            </a>
+                            <button onclick="openCaseStudy('bms-ev')" class="btn-pub btn-pub-solid">
+                                Case Study <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Publication 3 -->
+                    <div class="publication-card card-glass reveal">
+                        <div class="pub-header-row">
+                            <div class="pub-badge-wrapper ieee">
+                                <i class="fa-solid fa-graduation-cap"></i> IEEE-MPCON
+                            </div>
+                            <div class="pub-year">2026</div>
+                        </div>
+                        <div class="pub-icon-wrapper">
+                            <i class="fa-solid fa-charging-station"></i>
+                        </div>
+                        <h4>Multi-Modal Energy Forecasting and Smart Load Balancing for EV Battery System Using Edge AI and IoT</h4>
+                        <span class="pub-authors">A. Raghu Vardhan, et al.</span>
+                        <span class="pub-venue">IEEE Global Power & Energy Conference</span>
+                        <p class="pub-desc">Designs a localized Edge AI algorithm coupled with IoT nodes to dynamically predict thermal runs and implement real-time load balancing.</p>
+                        <div class="pub-actions">
+                            <a href="https://ieeexplore.ieee.org/document/11508515" target="_blank" rel="noopener noreferrer" class="btn-pub btn-pub-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Publisher Link
+                            </a>
+                            <button onclick="openCaseStudy('edge-ai-ev')" class="btn-pub btn-pub-solid">
+                                Case Study <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h3 class="section-title text-center">Engineering Projects</h3>
+                <div class="divider"></div>
+
+                <div class="projects-grid" style="display: flex; justify-content: center; max-width: 800px; margin: 0 auto;">
+                    <!-- Project 1: Arduino Industrial Control -->
+                    <div class="project-item reveal" style="width: 100%; max-width: 600px;">
+                        <div class="project-card card-glass">
+                            <div class="project-img-container">
+                                <div class="project-mesh-bg"></div>
+                                <i class="fa-solid fa-gears project-vector-icon"></i>
+                                <span class="project-category-badge">Engineering Project</span>
+                            </div>
+                            <div class="project-details">
+                                <h4>Real-Time Industrial Process Controlling & Monitoring using Mobile</h4>
+                                <p>Designed and built an Arduino-based real-time industrial monitoring and feedback control system featuring wireless Bluetooth telemetry.</p>
+                                <ul class="project-bullet-list">
+                                    <li>Integrated temperature, gas, and current sensors to monitor process parameters.</li>
+                                    <li>Implemented automated, relay-driven isolation safety loops and auditory/visual alerts.</li>
+                                    <li>Built a scalable system architecture demonstrating low-latency local telemetry, suitable for smart manufacturing setups.</li>
+                                </ul>
+                                <div class="project-tech-tags">
+                                    <span class="tag">Arduino</span>
+                                    <span class="tag">Bluetooth (HC-05)</span>
+                                    <span class="tag">Relay Isolation</span>
+                                    <span class="tag">Sensors</span>
+                                    <span class="tag">Telemetry</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership & Achievements Section -->
+        <section id="leadership" class="section leadership-section">
+            <div class="container">
+                <h3 class="section-title text-center">Leadership & Achievements</h3>
+                <div class="divider"></div>
+
+                <div class="projects-grid">
+                    <!-- Leadership 1: STEPCONE 2025 -->
+                    <div class="project-item reveal">
+                        <div class="project-card card-glass">
+                            <div class="project-img-container leadership-bg">
+                                <div class="project-mesh-bg"></div>
+                                <i class="fa-solid fa-users-gear project-vector-icon"></i>
+                                <span class="project-category-badge">Leadership</span>
+                            </div>
+                            <div class="project-details">
+                                <h4>Student Council General Secretary — STEPCONE 2025</h4>
+                                <p>Successfully coordinated and organized the national-level symposium STEPCONE 2025, demonstrating strong leadership and management capabilities.</p>
+                                <ul class="project-bullet-list">
+                                    <li>Organized events, managed cross-functional student committees, and optimized event logistics.</li>
+                                    <li>Designed and engineered a centralized feedback gathering system, collecting metrics from 400+ attendees.</li>
+                                    <li>Analyzed feedback data to generate actionable strategies, boosting community engagement metrics by 25% year-over-year.</li>
+                                </ul>
+                                <div class="project-tech-tags">
+                                    <span class="tag">Leadership</span>
+                                    <span class="tag">Event Management</span>
+                                    <span class="tag">Data Analysis</span>
+                                    <span class="tag">Operations</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leadership 2: SPOC -->
+                    <div class="project-item reveal">
+                        <div class="project-card card-glass">
+                            <div class="project-img-container leadership-bg">
+                                <div class="project-mesh-bg"></div>
+                                <i class="fa-solid fa-diagram-project project-vector-icon"></i>
+                                <span class="project-category-badge">Activities</span>
+                            </div>
+                            <div class="project-details">
+                                <h4>Branch SPOC & Efficiency Innovation</h4>
+                                <p>Appointed as the Single Point of Contact (SPOC) for the Electrical and Electronics Engineering branch at GMRIT.</p>
+                                <ul class="project-bullet-list">
+                                    <li>Managed critical communication loops and scheduling between the student body, branch faculty, and college administrators.</li>
+                                    <li>Fostered team collaborations for technical events, creating documentation and study resources.</li>
+                                    <li><strong>Efficiency Engineering:</strong> Independently designed a custom electrical solution that improved active power efficiency of an active laboratory rig by 15%, resolving key power-factor and voltage instability issues.</li>
+                                </ul>
+                                <div class="project-tech-tags">
+                                    <span class="tag">SPOC Liaison</span>
+                                    <span class="tag">Efficiency Boost</span>
+                                    <span class="tag">Power Factor</span>
+                                    <span class="tag">Collaboration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievement: STEPCONE 2026 Project Expo -->
+                    <div class="project-item reveal">
+                        <div class="project-card card-glass">
+                            <div class="project-img-container">
+                                <div class="project-mesh-bg"></div>
+                                <i class="fa-solid fa-trophy project-vector-icon"></i>
+                                <span class="project-category-badge">Achievement</span>
+                              </div>
+                            <div class="project-details">
+                                <h4>Project Expo Participant — STEPCONE 2026</h4>
+                                <h5 class="company-name" style="margin-top: 0; margin-bottom: 12px; font-size: 0.95rem; color: var(--primary);">GMR Institute of Technology (GMRIT)</h5>
+                                <p>Successfully participated in the STEPCONE 2026 Project Expo at GMR Institute of Technology, where I presented an innovative engineering project to experts and peers.</p>
+                                <ul class="project-bullet-list">
+                                    <li>Demonstrated hands-on technical skills, engineering design, and real-world project development experience.</li>
+                                    <li>Communicated complex technical concepts effectively with faculty members, industry experts, and student reviewers.</li>
+                                    <li>Fostered knowledge exchange in research, technological innovation, teamwork, and engineering principles.</li>
+                                </ul>
+                                <div class="project-tech-tags" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                                    <div class="tags-group" style="display: flex; gap: 8px;">
+                                        <span class="tag">Project Expo</span>
+                                        <span class="tag">GMRIT</span>
+                                        <span class="tag">2026</span>
+                                    </div>
+                                    <span class="cert-badge" style="cursor: default;"><i class="fa-solid fa-award"></i> Participant</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <h3 class="section-title text-center">Certificates & Supporting Documents</h3>
+                <div class="divider"></div>
+
+                <div class="certs-grid">
+                    <!-- Cert 1: EV -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-solid fa-charging-station"></i></div>
+                            <div class="cert-title-org">
+                                <h4>Electric Vehicles and Mobility</h4>
+                                <span class="cert-org">École des Ponts ParisTech & Coursera</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Nov 15, 2024
+                        </div>
+                        <p class="cert-desc">Explored electric vehicle powertrains, high-voltage battery sizing, battery management systems (BMS), charging structures, and clean energy transportation models.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782300578597.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+
+                    <!-- Cert 2: Renewable Coursera -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="cert-title-org">
+                                <h4>Renewable Energy: Fundamentals & Opportunities</h4>
+                                <span class="cert-org">University at Buffalo & Coursera</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Nov 16, 2024
+                        </div>
+                        <p class="cert-desc">Learned technical physics, efficiency constraints, and grid interfaces of wind turbines, solar photovolatics, biomass systems, hydro power, and smart grid economic pathways.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782300578604.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+
+                    <!-- Cert 3: L&T Renewable -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                            <div class="cert-title-org">
+                                <h4>Renewable Energy Technologies and Grid Integration</h4>
+                                <span class="cert-org">L&T EduTech</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Dec 2024 &bull; 32 Hours
+                        </div>
+                        <p class="cert-desc">Advanced pathway covering grid synchronization of wind/solar farms, power electronic converter topologies, active/reactive power control, and grid code compliance.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782300547862.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+
+                    <!-- Cert 4: AWS -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+                            <div class="cert-title-org">
+                                <h4>AWS Academy Graduate (Cloud Foundations)</h4>
+                                <span class="cert-org">AWS Academy</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Jan 04, 2025 &bull; 20 Hours
+                        </div>
+                        <p class="cert-desc">Gained competency in cloud infrastructure, virtualization, VPC networks, secure identity management (IAM), compute scaling, elastic load balancing, and storage tiers.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782300578587.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+
+                    <!-- Cert 5: L&T Full Stack -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="cert-title-org">
+                                <h4>Full-Stack Web Dev Bootcamp</h4>
+                                <span class="cert-org">L&T EduTech</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Jan 2025 &bull; 33 Hours
+                        </div>
+                        <p class="cert-desc">Completed a full-stack engineering curriculum focusing on responsive web pages (HTML5, CSS3, ES6 JS), database design (MySQL), PHP backend scripting, and WordPress.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782300563141.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+
+                    <!-- Cert 6: Prompt Engineering -->
+                    <div class="cert-item card-glass reveal">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+                            <div class="cert-title-org">
+                                <h4>Prompt Engineering for ChatGPT</h4>
+                                <span class="cert-org">Vanderbilt University & Coursera</span>
+                            </div>
+                        </div>
+                        <div class="cert-meta">
+                            <i class="fa-regular fa-calendar-days"></i> Feb 26, 2025
+                        </div>
+                        <p class="cert-desc">Mastered prompt patterns to leverage Large Language Models for automated document analysis, logical code generation, chain-of-thought analysis, and custom application workflows.</p>
+                        <a href="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782241436095.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-cert">View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h3 class="section-title text-center">Get In Touch</h3>
+                <div class="divider"></div>
+                <p class="section-intro text-center">Have a question or want to discuss electrical engineering opportunities, renewable energy research, or VLSI verification? Drop a message!</p>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info reveal reveal-left">
+                        <div class="contact-method card-glass">
+                            <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="method-details">
+                                <span>Email Me</span>
+                                <a href="mailto:raghuvardhanankamreddy78@gmail.com" class="method-link" id="emailLink">raghuvardhanankamreddy78@gmail.com</a>
+                            </div>
+                            <button class="copy-btn" onclick="copyText('raghuvardhanankamreddy78@gmail.com', 'Email copied!')" title="Copy to clipboard"><i class="fa-regular fa-copy"></i></button>
+                        </div>
+
+                        <div class="contact-method card-glass">
+                            <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="method-details">
+                                <span>Call Me</span>
+                                <a href="tel:7075590320" class="method-link">+91 70755 90320</a>
+                            </div>
+                            <button class="copy-btn" onclick="copyText('7075590320', 'Phone number copied!')" title="Copy to clipboard"><i class="fa-regular fa-copy"></i></button>
+                        </div>
+
+                        <div class="contact-method card-glass">
+                            <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="method-details">
+                                <span>Location</span>
+                                <p class="method-link">Narsipatnam, Anakapalle, Andhra Pradesh, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container card-glass reveal reveal-right">
+                        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- WEB3FORMS ACCESS KEY (Required) -->
+                            <input type="hidden" name="access_key" value="552f72cf-72e4-4b7b-a60c-22e4e366ea44">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                            
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="e.g. john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="e.g. Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block"><i class="fa-regular fa-paper-plane"></i> Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification (for Clipboard copy & form submission feedback) -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-prefix">A</span>R<span class="logo-suffix">V</span>
+                </a>
+                <p>Electrical & Electronics Engineer. Developing efficient energy solutions & verifying tomorrow's digital systems.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h5>Navigation</h5>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#publications">Research</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#leadership">Leadership & Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-declaration">
+                <h5>Declaration</h5>
+                <p class="declaration-text">"I hereby declare that the information provided above is true and correct to the best of my knowledge."</p>
+                <span class="declaration-signature">— A. Raghu Vardhan</span>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Ankamreddy Raghu Vardhan. All rights reserved.</p>
+                <div class="footer-bottom-socials">
+                    <a href="https://linkedin.com/in/raghuvardhan09" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/raghuvardhan099" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:raghuvardhanankamreddy78@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Case Study Modal Overlay -->
+    <div id="caseStudyModal" class="modal-overlay" onclick="closeCaseStudy(event)">
+        <div class="modal-content card-glass" onclick="event.stopPropagation()">
+            <button class="modal-close-btn" onclick="closeCaseStudy(event)" aria-label="Close Case Study">&times;</button>
+            <div id="modalBody">
+                <!-- Case study contents dynamically loaded from script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-container">
+        <!-- Chatbot FAB Toggle Button -->
+        <button id="chatbotToggleBtn" class="chatbot-toggle-btn" aria-label="Toggle Chatbot" onclick="toggleChatbot()">
+            <i class="fa-solid fa-comments"></i>
+            <span class="pulse-ring"></span>
+        </button>
+
+        <!-- Chatbot Chat Window -->
+        <div id="chatbotWindow" class="chatbot-window card-glass hidden">
+            <!-- Header -->
+            <div class="chatbot-header">
+                <div class="chatbot-bot-info">
+                    <div class="chatbot-avatar-container">
+                        <img src="file:///C:/Users/raghu/.gemini/antigravity/brain/ebd426fa-824b-4115-8629-1f1699253fbc/media__1782240361437.jpg" alt="Raghu's Assistant" class="chatbot-avatar">
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="chatbot-title-container">
+                        <h4>Raghu's Assistant</h4>
+                        <span class="chatbot-status">Online</span>
+                    </div>
+                </div>
+                <button id="chatbotCloseBtn" class="chatbot-close-btn" aria-label="Minimize Chatbot">
+                    <i class="fa-solid fa-minus"></i>
+                </button>
+            </div>
+
+            <!-- Messages Area -->
+            <div id="chatbotMessages" class="chatbot-messages">
+                <!-- Messages will be dynamically added here by JavaScript -->
+            </div>
+
+            <!-- Suggestion Chips Area -->
+            <div id="chatbotChips" class="chatbot-chips">
+                <button class="chip" onclick="sendQuickQuery('About Raghu 👤')">About Raghu 👤</button>
+                <button class="chip" onclick="sendQuickQuery('VLSI Internship 🛠️')">VLSI Internship 🛠️</button>
+                <button class="chip" onclick="sendQuickQuery('Research Papers 📚')">Research Papers 📚</button>
+                <button class="chip" onclick="sendQuickQuery('Technical Skills 💻')">Skills 💻</button>
+                <button class="chip" onclick="sendQuickQuery('Projects 🚀')">Projects 🚀</button>
+                <button class="chip" onclick="sendQuickQuery('Contact ✉️')">Contact ✉️</button>
+            </div>
+
+            <!-- Input Area -->
+            <form id="chatbotInputForm" class="chatbot-input-form" onsubmit="handleChatSubmit(event)">
+                <input type="text" id="chatbotInput" required placeholder="Type a message..." autocomplete="off">
+                <button type="submit" class="chatbot-send-btn" aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+
+    <!-- INLINE CHATBOT SCRIPT TO BYPASS CACHE -->
+    <script>
+        const chatWindow = document.getElementById('chatbotWindow');
+        const chatToggleBtn = document.getElementById('chatbotToggleBtn');
+        let chatOpen = false;
+
+        function toggleChatbot() {
+            chatOpen = !chatOpen;
+            if (chatOpen) {
+                chatWindow.classList.remove('hidden');
+                chatToggleBtn.classList.add('active');
+            } else {
+                chatWindow.classList.add('hidden');
+                chatToggleBtn.classList.remove('active');
+            }
+        }
+    </script>
+</body>
+</html>
